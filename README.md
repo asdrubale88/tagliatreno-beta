@@ -13,11 +13,13 @@ Un telefono con **Android 16 o successivo** (processore arm64, cioè quasi tutti
 1. Apri [l'ultimo rilascio](../../releases/latest) dal telefono e scarica il file `.apk`.
 2. Aprilo e, se Android lo chiede, consenti l'installazione da quella fonte.
 
-Per avere gli aggiornamenti da soli: installa [Obtainium](https://obtainium.imranr.dev), scegli "Aggiungi app" e incolla l'indirizzo di questa pagina.
+**Aggiornamenti:** dalla 0.2.31 l'app avvisa quando c'è una versione nuova e la installa da sola quando tocchi "Aggiorna" (la prima volta Android chiede il permesso). All'apertura, quando aggiorni i treni e ogni tanto mentre è aperta, controlla questa pagina su GitHub; si può spegnere in Opzioni > Info.
+
+In alternativa: installa [Obtainium](https://obtainium.imranr.dev), scegli "Aggiungi app" e incolla l'indirizzo di questa pagina.
 
 ## I tuoi dati
 
-- Non c'è un nostro server: il telefono chiede i dati direttamente alle fonti (ViaggiaTreno, RFI, Ministero dei Trasporti, lefrecce.it, OpenStreetMap, OpenFreeMap), che vedono il tuo indirizzo IP come per un normale sito.
+- Non c'è un nostro server: il telefono chiede i dati direttamente alle fonti (ViaggiaTreno, RFI, Ministero dei Trasporti, lefrecce.it, OpenStreetMap, OpenFreeMap, e GitHub per gli aggiornamenti), che vedono il tuo indirizzo IP come per un normale sito.
 - Treni seguiti, cronologia, biglietti importati e QR restano sul telefono. Il backup di Android, se attivo, copia nel tuo account Google preferiti, tratte, avvisi e impostazioni.
 - La posizione è usata solo se la concedi.
 - **Chat del treno:** i messaggi, anche vocali, passano da server pubblici di terzi (relay Nostr), cifrati per quel treno: chiunque segua lo stesso treno con l'app può leggerli. Non c'è moderazione; puoi bloccare un autore. Non scrivere dati personali.
